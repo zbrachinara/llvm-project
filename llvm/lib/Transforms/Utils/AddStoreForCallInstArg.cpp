@@ -45,8 +45,7 @@ PreservedAnalyses ArgStorePass::run(Function &F, FunctionAnalysisManager &) {
         if (isStackStorable(Ty)) {
           IRBuilder<> InEntry(AllocaInsertPt);
           AllocaInst *alloc_inst = InEntry.CreateAlloca(Ty, nullptr,
-            F.getName() + Twine("_call") + Twine(CB->getDebugLoc().getLine()) +
-            "_arg" + Twine(i));
+            F.getName() + "_arg" + Twine(i));
 
           BeforeCall.CreateStore(Arg, alloc_inst);
 
