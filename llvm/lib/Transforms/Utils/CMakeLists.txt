@@ -84,6 +84,7 @@ add_llvm_component_library(LLVMTransformUtils
   SimplifyIndVar.cpp
   SimplifyLibCalls.cpp
   SizeOpts.cpp
+  SplitBlockOnCallInst.cpp
   SplitModule.cpp
   SplitModuleByCategory.cpp
   StripNonLineTableDebugInfo.cpp
